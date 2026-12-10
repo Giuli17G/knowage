@@ -1,0 +1,66 @@
+{
+  "name": "knowagecockpitengine",
+  "version": "9.0.0-SNAPSHOT",
+  "description": "Knowage Cockpit Engine",
+  "main": "index.js",
+  "scripts": {
+    "test": "karma start",
+    "build": "grunt knowagecockpit-concat",
+    "test:bundles": "node --test ../../test/nodejs/bundles.test.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KnowageLabs/Knowage-Server.git"
+  },
+  "keywords": [
+    "business",
+    "intelligence",
+    "bi",
+    "spagobi",
+    "knowage",
+    "bigdata"
+  ],
+  "homepage": "https://github.com/KnowageLabs/Knowage-Server#readme",
+  "private": true,
+  "author": "knowage labs <knowage@eng.it>",
+  "license": "AGPL-3.0",
+  "bugs": {
+    "url": "https://github.com/KnowageLabs/Knowage-Server/issues"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "5.12.0",
+    "ag-grid-community": "23.1.1",
+    "angularjs-slider": "^7.1.0",
+    "angular-tree-control": "0.2.30",
+    "angular-ui-codemirror": "0.3.0",
+    "canvg": "1.5.3",
+    "codemirror": "5.32.0",
+    "file-saver": "2.0.0",
+    "html2canvas": "1.4.1",
+    "jsonformatter": "0.6.0",
+    "jspdf": "4.2.1",
+    "luxon": "^3.1.1",
+    "moment": "2.29.4",
+    "ng-wysiwyg": "0.6.2",
+    "ol-ext": "^4.0.4",
+    "toastify-js": "^1.6.1",
+    "weather-icons": "1.3.2"
+  },
+  "devDependencies": {
+    "angular": "^1.7.9",
+    "angular-mocks": "^1.7.9",
+    "grunt": "^1.3.0",
+    "grunt-cli": "1.4.3",
+    "grunt-contrib-concat": "^1.0.1",
+    "grunt-contrib-cssmin": "^3.0.0",
+    "grunt-contrib-uglify": "^5.0.0",
+    "jasmine": "^3.5.0",
+    "jsonpath": "^1.0.2",
+    "karma": "^4.4.1",
+    "karma-chrome-launcher": "^3.1.0",
+    "karma-firefox-launcher": "^1.3.0",
+    "karma-ie-launcher": "^1.0.0",
+    "karma-jasmine": "^3.1.1",
+    "source-map": "0.5.7"
+  }
+}

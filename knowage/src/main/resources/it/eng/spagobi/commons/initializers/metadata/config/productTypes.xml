@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRODUCT_TYPES>
+	<PRODUCT_TYPE label="KnowageSI" active="true">
+		<ENGINE label="knowageofficeengine" />
+		<ENGINE label="knowageqbeengine" />
+		<ENGINE label="knowagetalendengine" />
+		<ENGINE label="knowagecockpitengine" />
+		<ENGINE label="knowageolapengine" />
+		<ENGINE label="knowagedossierengine" />
+		<ENGINE label="knowagedashboardengine" />
+		<ENGINE label="knowagebirtreporteng" />
+		<ENGINE label="knowagejasperreporte" />
+		<ENGINE label="knowagekpiengine" />
+	</PRODUCT_TYPE>
+</PRODUCT_TYPES>

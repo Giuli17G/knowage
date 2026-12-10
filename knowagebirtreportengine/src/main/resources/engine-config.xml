@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ENGINE-CONFIGURATION>
+
+	<!-- ====================================================================================== -->
+	<!--  SSO settings 																	--> 
+	<!-- ====================================================================================== -->
+	<INTEGRATION_CLASS_JNDI>java:comp/env/sso_class</INTEGRATION_CLASS_JNDI>
+	<FILTER_RECEIPT>/proxyCallback</FILTER_RECEIPT>
+	<!--  SPAGOBI_SERVER_URL Address for invoking WebService, if empty use the request parameters -->
+	<SPAGOBI_SERVER_URL></SPAGOBI_SERVER_URL>
+	<SPAGOBI_SERVER_URL_JNDI_NAME>java:comp/env/service_url</SPAGOBI_SERVER_URL_JNDI_NAME>	
+	<!-- Public HTTPS API base URL, including its REST application path
+	     (e.g. https://host/knowage-api/api).
+	     Required only by ${KNOWAGE_EXTERNAL_LIBRARY:filename} in report templates.
+	     Resolved in memory at execution time using the current user's expiring JWT.
+	     Intended for URL resources such as images, not BIRT .rptlibrary resolution.
+	     The JWT must remain valid until BIRT downloads the resource.
+	     Exclude authorization query parameters from proxy and access logs. -->
+	<EXTERNAL_LIBRARIES_API_BASE_URL></EXTERNAL_LIBRARIES_API_BASE_URL>
+	<!-- Optional server-side API base URL for all placeholders in PDF output,
+	     and backgroundImage properties in other outputs.
+	     Other placeholders keep the public URL above. Empty means use the public URL.
+	     HTTPS is required except for HTTP loopback (localhost, 127.0.0.1, [::1]).
+	     Example for an API in the same Tomcat: http://127.0.0.1:8080/knowage-api/api
+	     Authentication is unchanged; exclude authorization query parameters from local access logs too.
+	     Server-rendered formats other than PDF may still download ordinary images using the public URL. -->
+	<EXTERNAL_LIBRARIES_INTERNAL_API_BASE_URL></EXTERNAL_LIBRARIES_INTERNAL_API_BASE_URL>
+	<!--  THE JNDI RESOURCE NAME FOR RETRIVE THE RESOURCE PATH -->
+	<RESOURCE_PATH_JNDI_NAME>java:comp/env/resource_path</RESOURCE_PATH_JNDI_NAME>
+	<!--  THE JNDI NAME FOR SPAGOBI DOMAIN -->
+	<!-- SPAGOBI_DOMAIN_JNDI_NAME>java:comp/env/spagobi_domain</SPAGOBI_DOMAIN_JNDI_NAME-->	
+	<SecurityServiceProxy_URL>/services/SecurityService</SecurityServiceProxy_URL>
+	<SchedulerServiceProxy_URL>/services/SchedulerService</SchedulerServiceProxy_URL>
+	<EventServiceProxy_URL>/services/EventService</EventServiceProxy_URL>
+	<ContentServiceProxy_URL>/services/ContentService</ContentServiceProxy_URL>
+	<AuditServiceProxy_URL>/services/AuditService</AuditServiceProxy_URL>
+	<DataSourceServiceProxy_URL>/services/DataSourceService</DataSourceServiceProxy_URL>
+	<DocumentExecuteServiceProxy_URL>/services/DocumentExecuteService</DocumentExecuteServiceProxy_URL>
+	<DataSetServiceProxy_URL>/services/DataSetService</DataSetServiceProxy_URL>
+	<SbiDocumentServiceProxy_URL>/services/SbiDocumentService</SbiDocumentServiceProxy_URL>
+	<MetamodelServiceProxy_URL>/services/MetamodelService</MetamodelServiceProxy_URL>
+
+	<!-- default XLS emitter -->
+	<!-- <XLS_EMITTER id="org.eclipse.birt.report.engine.emitter.prototype.excel" output_format="xls" /> -->
+	<!-- spudsoft XLS emitter -->
+	<XLS_EMITTER id="uk.co.spudsoft.birt.emitters.excel.XlsEmitter" output_format="xls_spudsoft" />
+  	<!-- arctorus  emitter -->
+  	<!-- <XLS_EMITTER id="com.arctorus.export.birt43x.xls" output_format="xls" /> -->
+	
+	<!-- spudsoft XLSX emitter -->
+	<XLSX_EMITTER id="uk.co.spudsoft.birt.emitters.excel.XlsxEmitter" output_format="xlsx" />
+  	<!-- arctorus XLSX emitter -->
+	<!-- <XLSX_EMITTER id="com.arctorus.export.birt43x.xlsx" output_format="xlsx" /> -->
+	
+	<!-- default DOC emitter -->
+	<DOC_EMITTER id="org.eclipse.birt.report.engine.emitter.word" output_format="doc" />	
+	<!-- arctorus DOC emitter -->
+	<!-- <DOC_EMITTER id="com.arctorus.export.birt43x.doc" output_format="doc" /> -->
+
+	<!-- default DOCX emitter -->
+	<DOCX_EMITTER id="org.eclipse.birt.report.engine.emitter.docx" output_format="docx" />	
+	<!-- arctorus DOCX emitter -->
+	<!-- <DOCX_EMITTER id="com.arctorus.export.birt43x.docx" output_format="docx" /> -->
+
+	<!-- default PPT emitter -->
+	<PPT_EMITTER id="org.eclipse.birt.report.engine.emitter.ppt" output_format="ppt" />
+
+	<!-- default PPTX emitter -->
+	<PPTX_EMITTER id="org.eclipse.birt.report.engine.emitter.pptx" output_format="pptx" />
+	<!-- arctorus PPTX emitter -->
+	<!-- <PPTX_EMITTER id="com.arctorus.export.birt43x.pptx" output_format="pptx" /> -->
+	
+	<!--  <CSV_EMITTER_ENCODING>UTF-8</CSV_EMITTER_ENCODING> -->
+ 
+	<HMAC_JNDI_LOOKUP>java:comp/env/hmacKey</HMAC_JNDI_LOOKUP>
+ 
+</ENGINE-CONFIGURATION>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<USER_FUNCTIONALITIES>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DatasetManagement" description="DatasetManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="SelfServiceDatasetManagement" description="SelfServiceDatasetManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="SelfServiceMetaModelManagement" description="SelfServiceMetaModelManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ReadEnginesManagement" description="ReadEnginesManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="FunctionalitiesManagement" description="FunctionalitiesManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="LovsManagement" description="LovsManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ConstraintManagement" description="ConstraintManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ParameterManagement" description="ParameterManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentDevManagement" description="DocumentDevManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentTestManagement" description="DocumentTestManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentAdminManagement" description="DocumentAdminManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="EventsManagement" description="EventsManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="WorklistManagement" description="WorklistManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentManagement" description="DocumentManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ProfileAttributeManagement" description="ProfileAttributeManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DataSourceManagement" description="DataSourceManagement" />
+    <USER_FUNCTIONALITY productType="KnowageSI" name="DataSourceRead" description="DataSourceRead" />
+    <USER_FUNCTIONALITY productType="KnowageSI" name="DataSourceBigData" description="DataSourceBigData" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentUserManagement" description="DocumentUserManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentDeleteManagement" description="DocumentDeleteManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentStateManagement" description="DocumentStateManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentDetailManagement" description="DocumentDetailManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ViewMyFolderAdmin" description="ViewMyFolderAdmin" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentMetadataManagement" description="DocumentMetadataManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="LovsView" description="LovsView" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ConstraintView" description="ConstraintView" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ParameterView" description="ParameterView" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentMoveDownState" description="DocumentMoveDownState" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentMoveUpState" description="DocumentMoveUpState" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ModifyRefresh" description="ModifyRefresh" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="MenuManagement" description="MenuManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="HotLinkManagement" description="HotLinkManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ProfileManagement" description="ProfileManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="UserSaveDocumentFunctionality" description="UserSaveDocumentFunctionality" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="MetaModelsCatalogueManagement" description="MetaModelsCatalogueManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="CreateCockpitFunctionality" description="CreateCockpitFunctionality" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="CreateChartFunctionality" description="CreateChartFunctionality" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ImagesManagement" description="ImagesManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="FederationDefinition" description="FederationDefinition" />	
+	<USER_FUNCTIONALITY productType="KnowageSI" name="CreateDatasetsAsFinalUser" description="CreateDatasetsAsFinalUser" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="MultisheetCockpit" description="MultisheetCockpit" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ChartWidget" description="ChartWidget" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="StaticWidget" description="StaticWidget" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="AnalyticalWidget" description="AnalyticalWidget" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="MetaModelLifecycleManagement" description="MetaModelLifecycleManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DomainWrite" description="DomainWrite" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ManageCrossNavigation" description="ManageCrossNavigation" />	
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ExecuteCrossNavigation" description="ExecuteCrossNavigation" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DiscoveryWidgetUse" description="DiscoveryWidgetUse" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ReadRoles" description="ReadRoles" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="PythonWidget" description="CreatePythonWidget" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="PythonDataset" description="CreatePythonDataset" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="LicenseReadOnly" description="LicenseReadOnly" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="WorkspaceManagement" description="WorkspaceManagement"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DistributionListUser" description="DistributionListUser"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DistributionListManagement" description="DistributionListManagement"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ArtifactCatalogueManagement" description="ArtifactCatalogueManagement"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="RegistryDataEntry" description="RegistryDataEntry" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="WidgetGalleryManagement" description="WidgetGalleryManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ResourceManagement" description="ResourceManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ResourceManagementDev" description="ResourceManagementDev" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ProfileAttributeListManagement" description="ProfileAttributeListManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="ThemeManagement" description="ThemeManagement"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DashboardThemeManagement" description="DashboardThemeManagement"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="QbeAdvancedSaving" description="QbeAdvancedSaving"/>	
+	<USER_FUNCTIONALITY productType="KnowageSI" name="CategoryManagement" description="CategoryManagement"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="MondrianSchemaManagement" description="MondrianSchemaManagement"/>
+	<USER_FUNCTIONALITY productType="KnowageSI" name="SharedDevelopment" description="SharedDevelopment" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="KpiManagement" description="KpiManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="KpiSchedulation" description="KpiSchedulation" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="AlertManagement" description="AlertManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="NotifyContextBrokerAction" description="NotifyContextBrokerAction" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="GisWebDesigner" description="GisWebDesigner" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="MapWidgetUse" description="MapWidgetUse" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="DocumentAdministration" description="DocumentAdministration" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="FunctionsCatalogManagement" description="FunctionsCatalogManagement" />
+	<USER_FUNCTIONALITY productType="KnowageSI" name="SyncronizeRolesManagement" description="SyncronizeRolesManagement" />
+    <USER_FUNCTIONALITY productType="KnowageSI" name="LogManagement" description="LogManagement" />
+
+
+</USER_FUNCTIONALITIES>
